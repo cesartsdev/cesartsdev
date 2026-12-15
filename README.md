@@ -12,16 +12,16 @@
 
 ---
 
-### 🚀 About Me
+About Me
 
-- 🎓 **6th-semester Systems Engineering student** and **Software Analysis & Development (ADSO) Technologist** in progress.
-- 💻 Building full-stack and backend solutions with **HTML, CSS, JavaScript, Python, Java, SQL Server, and Laragon**.
-- 🌱 Currently strengthening **Data Structures & Algorithms**, **Clean Architecture**, and **automated testing**.
-- 🎯 Long-term goal: engineering scalable, high-impact software at global technology companies.
+ **6th-semester Systems Engineering student** and **Software Analysis & Development (ADSO) Technologist** in progress.
+Building full-stack and backend solutions with **HTML, CSS, JavaScript, Python, Java, SQL Server, and Laragon**.
+Currently strengthening **Data Structures & Algorithms**, **Clean Architecture**, and **automated testing**.
+Long-term goal: engineering scalable, high-impact software at global technology companies.
 
 ---
 
-### 🛠️ Tech Stack
+Tech Stack
 
 **Languages & Web**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -38,7 +38,7 @@
 
 ---
 
-### 📌 Featured Projects
+ Featured Projects
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -46,7 +46,7 @@
 
 ---
 
-### 📊 GitHub Activity
+GitHub Activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=cesartsdev&show_icons=true&theme=tokyonight&hide_border=true" alt="cesartsdev GitHub stats" />
