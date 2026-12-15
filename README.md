@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Julio César (`@cesartsdev`) 👋
+# Hi there, I'm Julio César (`@cesartsdev`) 
 
 **Systems Engineering Student & ADSO Technologist | Building web & backend apps with Python, Java, JavaScript & SQL Server**
 
